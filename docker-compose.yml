@@ -1,7 +1,7 @@
 version: '3'
 services:
     web:
-        image: nginx:latest
+        image: nginx:latest@sha256:d7651a0bea498cc758e97b83fd83bfd43971169f4a5ef8009ccda1cec48813e7
         ports:
             - "80:80"
         volumes:
@@ -15,7 +15,7 @@ services:
         volumes:
             - ./app:/app
     mysql:
-        image: mariadb:latest
+        image: mariadb:latest@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c
         environment:
             MYSQL_ROOT_PASSWORD: 'vMydAVj5z3D0VQkbxqXn'
             MYSQL_USER: 'svmotor-socialtool'
@@ -26,7 +26,7 @@ services:
         ports:
             - 3306:3306
     phpmyadmin:
-        image: phpmyadmin
+        image: phpmyadmin@sha256:f56eda31dc741a8e2e785ca74afc825e368f1f6dc4ee2f85e70e69c47de5f0c1
         links:
             - mysql:db
         environment:
