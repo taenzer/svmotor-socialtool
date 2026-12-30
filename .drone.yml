@@ -8,7 +8,7 @@ trigger:
   - master
 pipeline:
   deploy:
-    image: appleboy/drone-ssh@sha256:8e2db5912a0e75eff816ae24ae2f54c58f9e091c363532c8274442f67729ac3c
+    image: appleboy/drone-ssh@sha256:787ed28b3dc3b3bb4ff07f4739a27f1c22b121445c98d8288ba6dc48ed6cb68b
     host:
       - manager01.der-taenzer.net
     username: dockeradmin
