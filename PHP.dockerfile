@@ -1,7 +1,7 @@
 ## WICHTIG: Wenn Änderungen an dieser Datei gemacht werden, muss danach docker-compose build aufgerufen
 ## werden, um das Image neu zu bauen!
 
-FROM php:fpm@sha256:cc26e15a96c62e9851b836c8f4ebf275092f6c0ae7205b0b768dbb281396b7e7
+FROM php:8.5-fpm
 
 ### Installing PHP Extensions
 # RUN <Linux Befehl der im PHP Container ausgeführt werden soll>
